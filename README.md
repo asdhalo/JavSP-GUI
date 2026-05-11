@@ -1,15 +1,7 @@
 # JavSP GUI
 
-JavSP (Jav Scraper Package) 的图形用户界面版本，基于 Tkinter + ttkbootstrap 构建。
+JavSP的图形用户界面版本，基于 https://github.com/Au3C2/JavSP 开发。
 
-## 功能特性
-
-- 🎬 自动扫描目录中的影片文件
-- 🔍 智能识别番号（DVD ID）
-- 🌐 多站点元数据刮削（JavDB, JavBus, JavLibrary 等）
-- 📊 实时进度监控和日志显示
-- 🎨 现代化 UI，支持浅色/深色主题
-- 📦 轻量级打包（Nuitka 编译后约 15-25MB）
 
 ## 快速开始
 
