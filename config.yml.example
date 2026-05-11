@@ -1,0 +1,54 @@
+# JavSP GUI 配置文件示例
+# 复制此文件为 config.yml 并修改配置
+
+scanner:
+  input_directory: ""
+  filename_extensions:
+    - .mp4
+    - .avi
+    - .rmvb
+    - .wmv
+    - .mkv
+    - .flv
+    - .ts
+  minimum_size: 230686720  # 最小文件大小（字节），默认 220MB
+  ignored_id_pattern: []
+
+network:
+  proxy_server: ""
+  retry: 3
+  timeout: 10
+
+crawler:
+  selection:
+    - javdb
+    - javbus
+    - javlib
+  required_keys:
+    - title
+    - cover
+  hardworking: false
+  use_javdb_cover: true
+  normalize_actress_name: true
+
+summarizer:
+  move_files: true
+  path: "{output_dir}/{actor}/{title}"
+  nfo:
+    enabled: true
+    base_info_only: false
+  cover:
+    highres: true
+    crop: true
+    add_watermark: false
+
+translator:
+  engine: ""
+  fields:
+    - title
+    - plot
+
+other:
+  interactive: false
+  check_update: true
+  gui_theme: flatly
