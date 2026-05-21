@@ -4,6 +4,8 @@ __pycache__/
 *$py.class
 *.so
 .Python
+
+# Distribution / packaging
 build/
 develop-eggs/
 dist/
@@ -16,15 +18,43 @@ parts/
 sdist/
 var/
 wheels/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
 
 # Virtual environments
 .venv/
+.env
 venv/
 env/
 ENV/
+env.bak/
+venv.bak/
 
 # IDE
 .vscode/
@@ -32,16 +62,18 @@ ENV/
 *.swp
 *.swo
 *~
+.codebuddy/
 
 # OS
 .DS_Store
 Thumbs.db
 
 # Project specific
+# Generated GUI config (not JavSP's tools/config.yml)
+/javsp_gui_config.yml
 tools/*.bak
 tools/*.ini.bak
 tools/*.yaml.bak
-*.spec
-.pytest_cache/
-.coverage
-htmlcov/
+covers/*.jpg
+covers/*.png
+covers/*.jpeg
